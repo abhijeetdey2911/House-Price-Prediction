@@ -1,0 +1,501 @@
+Area_sqft,Location,BHK,Bedrooms,Bathrooms,Floor,Facing,Parking,Lift,Property_Type,Near_School,Near_Hospital,Near_Mall,Near_Metro,Price
+1260,Kandivali,1BHK,3,1,3rd,East,Car,Yes,Independent House,1,1,1,0,6371881
+4172,Kandivali,1BHK,2,2,5th,East,Bike,No,Studio,0,1,0,1,18983509
+3492,Powai,3BHK,1,1,Ground,North,Car,No,Studio,0,0,0,1,24750211
+866,Kurla,1BHK,3,3,6th+,South,None,Yes,Studio,0,1,1,0,4532478
+4826,Powai,4BHK+,1,2,4th,West,Car,Yes,Villa,0,0,1,1,37578842
+3844,Bandra,1BHK,2,1,2nd,North,Both,Yes,Apartment,0,0,1,1,31699193
+3571,Kandivali,1BHK,2,1,1st,North,Car,Yes,Studio,1,0,1,0,15996703
+3319,Thane,4BHK+,3,2,2nd,West,None,No,Apartment,1,0,1,1,17731058
+530,Malad,2BHK,2,2,1st,North,Both,No,Villa,0,1,0,1,5360449
+2085,Goregaon,2BHK,1,1,2nd,South,Car,Yes,Studio,0,0,0,1,11798553
+1169,Kurla,4BHK+,2,3,1st,South,Car,Yes,Villa,0,1,0,0,11110738
+2791,Andheri,3BHK,1,1,5th,East,Both,Yes,Villa,1,0,1,1,20112272
+2833,Powai,1BHK,1,2,3rd,North,Bike,No,Apartment,0,1,1,0,19301912
+1584,Goregaon,4BHK+,2,1,1st,East,Both,No,Studio,0,1,1,1,11089358
+4955,Andheri,1BHK,3,2,1st,North,Bike,Yes,Villa,0,1,1,1,31219516
+3785,Goregaon,3BHK,4,2,Ground,South,None,Yes,Studio,1,1,1,1,21933150
+4517,Malad,1BHK,2,3,1st,South,None,No,Apartment,0,1,1,1,22490572
+3304,Andheri,4BHK+,1,2,Ground,South,Both,Yes,Villa,1,1,0,0,24107134
+874,Dadar,1BHK,1,2,4th,North,Both,Yes,Apartment,1,0,0,0,6467149
+1482,Borivali,2BHK,2,3,5th,South,None,No,Studio,1,1,0,1,7890499
+2958,Dadar,3BHK,3,2,Ground,North,Bike,Yes,Studio,1,0,0,1,22740155
+2447,Kandivali,3BHK,3,3,3rd,East,None,No,Apartment,1,1,0,1,12690121
+3147,Borivali,3BHK,1,3,6th+,North,Both,Yes,Independent House,1,0,1,1,17805852
+1375,Dadar,4BHK+,1,2,5th,East,None,Yes,Villa,0,1,1,1,14923836
+2206,Borivali,3BHK,3,2,Ground,North,Both,No,Studio,0,1,1,1,12233156
+589,Borivali,2BHK,4,1,5th,East,Both,No,Studio,0,0,1,1,3336405
+3134,Thane,4BHK+,2,3,5th,South,None,Yes,Villa,1,1,1,1,18994444
+3405,Powai,2BHK,1,1,5th,East,Bike,No,Apartment,0,1,1,0,23570989
+2299,Powai,1BHK,1,2,4th,South,Car,Yes,Apartment,1,1,0,0,15729635
+1667,Thane,1BHK,3,1,3rd,South,None,Yes,Apartment,1,0,1,0,7504619
+1928,Goregaon,1BHK,2,3,2nd,East,Car,No,Independent House,1,1,1,1,11363203
+3602,Bandra,1BHK,3,1,2nd,North,None,Yes,Independent House,0,0,1,1,30271037
+3956,Goregaon,2BHK,2,3,Ground,North,Car,Yes,Studio,1,1,1,1,22085468
+4290,Andheri,4BHK+,2,2,5th,West,Bike,No,Apartment,1,1,0,0,27752927
+1046,Andheri,4BHK+,2,2,Ground,North,Bike,No,Villa,0,0,0,1,10842905
+3288,Borivali,3BHK,1,3,4th,West,None,Yes,Studio,0,1,1,0,17531590
+2835,Dadar,2BHK,4,2,4th,North,Both,No,Villa,1,1,0,1,23297071
+1000,Dadar,1BHK,3,2,1st,North,Car,No,Studio,1,0,0,0,7182733
+2763,Powai,2BHK,4,2,4th,South,Both,No,Independent House,0,1,1,0,19865907
+2461,Kurla,3BHK,3,2,1st,West,Both,No,Studio,0,0,1,0,14418174
+641,Goregaon,3BHK,2,3,3rd,North,Both,Yes,Independent House,0,0,1,1,5765828
+2441,Kandivali,2BHK,1,1,Ground,West,Bike,Yes,Studio,1,0,1,0,11306535
+3224,Malad,2BHK,4,1,6th+,South,None,Yes,Apartment,0,1,1,1,16889580
+3012,Dadar,2BHK,1,2,3rd,South,None,No,Villa,0,0,0,1,24674788
+1763,Malad,4BHK+,3,1,4th,West,Bike,No,Apartment,0,0,1,1,11544132
+1878,Borivali,1BHK,1,1,3rd,South,Bike,No,Studio,1,1,1,1,9265618
+2956,Malad,2BHK,1,2,3rd,East,None,No,Studio,0,0,1,1,15208555
+1175,Kandivali,2BHK,4,2,3rd,East,Both,No,Studio,0,1,0,0,5730970
+4414,Thane,2BHK,2,1,4th,South,Car,No,Independent House,0,1,1,1,21406277
+434,Kandivali,3BHK,1,3,6th+,East,Car,No,Villa,0,1,1,1,5373243
+3552,Malad,3BHK,2,2,5th,North,Car,Yes,Villa,0,1,1,1,21257292
+2355,Kandivali,4BHK+,3,3,3rd,West,Both,Yes,Studio,1,0,0,1,13493808
+1985,Bandra,1BHK,1,1,1st,North,None,No,Studio,1,0,1,1,16031811
+4343,Borivali,4BHK+,4,2,4th,West,Bike,No,Independent House,1,0,1,0,24620542
+3473,Goregaon,1BHK,3,3,3rd,South,None,No,Apartment,0,0,1,0,18679154
+1421,Thane,3BHK,3,2,6th+,North,Both,Yes,Apartment,1,0,0,1,7949434
+3861,Dadar,3BHK,4,1,5th,South,Bike,Yes,Villa,1,1,1,0,31291379
+3013,Andheri,3BHK,1,3,4th,South,Both,No,Independent House,1,0,1,0,19647518
+4243,Goregaon,4BHK+,1,1,2nd,West,Car,No,Studio,0,0,1,1,25653851
+1900,Andheri,2BHK,3,1,5th,West,Car,Yes,Villa,0,0,0,0,13595152
+561,Borivali,2BHK,1,2,1st,West,Both,Yes,Independent House,1,1,1,1,4281876
+4697,Thane,3BHK,2,3,3rd,North,Bike,Yes,Apartment,1,1,1,0,22240469
+2381,Powai,2BHK,4,1,6th+,East,Bike,Yes,Independent House,0,0,1,0,17307483
+1395,Dadar,2BHK,2,1,2nd,West,None,No,Apartment,0,1,0,0,10675999
+3742,Bandra,4BHK+,1,3,6th+,West,Car,Yes,Independent House,1,0,0,1,33851943
+4951,Powai,1BHK,3,1,2nd,North,None,Yes,Villa,0,0,1,0,35449443
+4198,Borivali,3BHK,4,1,4th,West,None,No,Apartment,1,1,0,0,21951048
+1675,Goregaon,3BHK,1,3,2nd,North,Both,Yes,Villa,0,1,0,1,12814589
+1416,Bandra,4BHK+,1,3,1st,South,Both,Yes,Villa,1,0,0,1,16189923
+737,Kandivali,4BHK+,3,3,1st,West,None,Yes,Apartment,1,0,1,0,5995072
+1278,Malad,2BHK,3,3,Ground,West,Car,No,Apartment,0,1,1,1,6960678
+1476,Bandra,3BHK,2,2,1st,South,Both,Yes,Studio,1,0,0,0,12942086
+4393,Borivali,1BHK,4,3,5th,South,None,No,Studio,1,1,0,0,21671634
+779,Kurla,4BHK+,4,2,2nd,South,None,No,Studio,1,0,0,1,6864050
+892,Malad,1BHK,3,2,1st,West,None,Yes,Villa,0,1,1,1,6722725
+2462,Andheri,1BHK,2,2,4th,East,None,Yes,Villa,0,0,1,1,16948673
+4284,Dadar,3BHK,4,1,6th+,East,None,Yes,Studio,0,0,0,0,32013308
+464,Andheri,3BHK,3,2,6th+,East,None,Yes,Villa,1,1,0,1,6505411
+2968,Bandra,4BHK+,1,2,Ground,West,Both,No,Villa,0,0,0,0,28472563
+2427,Andheri,3BHK,4,1,6th+,South,Car,Yes,Apartment,1,0,0,1,15855921
+3095,Borivali,3BHK,2,1,2nd,West,None,Yes,Apartment,1,1,1,0,16515848
+1895,Kandivali,3BHK,2,1,Ground,South,Bike,Yes,Villa,0,0,0,1,12125039
+791,Goregaon,1BHK,2,3,2nd,West,Both,No,Studio,0,0,1,0,4048368
+4914,Dadar,4BHK+,1,1,4th,West,Both,Yes,Independent House,1,0,0,1,38937862
+4874,Andheri,2BHK,4,1,Ground,South,None,Yes,Studio,1,1,0,0,28941238
+3961,Andheri,1BHK,4,2,3rd,East,Both,No,Independent House,0,1,0,1,24282684
+2678,Bandra,3BHK,1,1,5th,South,None,No,Studio,0,1,0,1,22936733
+3499,Goregaon,1BHK,4,3,5th,North,Car,Yes,Apartment,0,0,0,0,19022509
+600,Powai,3BHK,1,1,2nd,North,Car,Yes,Villa,1,0,1,1,7538302
+3504,Andheri,3BHK,1,3,6th+,South,Both,Yes,Villa,1,0,0,0,23662328
+4998,Borivali,1BHK,1,1,3rd,West,Both,Yes,Apartment,1,0,0,0,24854403
+2854,Kurla,4BHK+,2,1,Ground,North,Bike,Yes,Independent House,1,1,0,1,18952947
+4045,Dadar,3BHK,4,1,3rd,North,Both,No,Independent House,1,0,1,0,30927121
+1204,Andheri,4BHK+,1,1,3rd,West,Bike,No,Independent House,0,0,1,1,10527193
+3131,Borivali,2BHK,4,3,6th+,West,Car,Yes,Apartment,0,0,1,1,16226614
+3173,Borivali,3BHK,2,3,Ground,East,Car,Yes,Independent House,1,1,1,0,17893985
+1970,Dadar,4BHK+,1,2,4th,West,None,No,Apartment,1,0,0,1,16843222
+3090,Powai,4BHK+,3,3,6th+,South,Car,Yes,Studio,0,0,0,0,23211737
+4240,Borivali,2BHK,2,1,3rd,South,Bike,Yes,Studio,0,0,0,0,21191748
+1428,Kurla,4BHK+,3,2,3rd,East,Both,Yes,Apartment,0,0,1,1,10437753
+902,Borivali,4BHK+,4,2,4th,North,None,Yes,Villa,0,0,0,1,9281447
+4893,Borivali,2BHK,4,2,3rd,North,Bike,Yes,Studio,1,1,0,0,24480730
+1270,Borivali,3BHK,2,1,3rd,West,Both,No,Independent House,0,0,1,0,8130831
+4888,Kandivali,4BHK+,4,3,3rd,South,None,Yes,Apartment,1,0,1,1,24923105
+606,Kandivali,4BHK+,3,1,5th,North,Car,Yes,Independent House,0,0,1,1,6347617
+1884,Powai,4BHK+,1,2,6th+,East,Bike,Yes,Independent House,0,0,0,1,16518704
+1263,Andheri,1BHK,1,1,1st,East,Both,No,Villa,0,0,0,1,9804559
+3190,Borivali,2BHK,1,1,6th+,South,None,No,Independent House,1,0,1,0,16966410
+963,Goregaon,1BHK,2,3,4th,East,None,No,Villa,1,0,0,1,7698091
+4591,Andheri,2BHK,4,3,3rd,East,Car,No,Studio,0,0,1,0,27297480
+2157,Powai,3BHK,3,2,6th+,South,Both,Yes,Apartment,1,0,1,0,15867038
+2078,Thane,3BHK,4,1,5th,West,Car,No,Independent House,1,0,0,1,11461068
+3642,Andheri,4BHK+,4,1,4th,West,Car,Yes,Apartment,0,1,1,0,23760160
+1459,Andheri,2BHK,4,3,2nd,East,Both,Yes,Independent House,0,1,1,1,10398060
+2122,Malad,3BHK,1,1,6th+,West,Both,No,Apartment,1,1,1,0,11550318
+3714,Bandra,2BHK,3,1,2nd,West,Both,No,Independent House,1,1,0,1,31771750
+3557,Malad,3BHK,3,1,3rd,East,Bike,No,Independent House,1,0,1,0,19535330
+3025,Kurla,1BHK,4,3,5th,West,Both,No,Independent House,0,1,1,0,17197431
+3129,Kandivali,3BHK,1,2,5th,East,None,No,Independent House,0,1,1,1,16202837
+1997,Kandivali,1BHK,1,2,6th+,North,Car,Yes,Independent House,1,0,1,1,10138238
+3460,Bandra,3BHK,3,1,4th,South,Bike,No,Independent House,0,1,1,0,30073667
+3093,Dadar,4BHK+,1,2,4th,South,Both,No,Independent House,0,1,1,0,25501833
+4027,Dadar,1BHK,1,3,5th,West,Bike,No,Independent House,1,0,1,1,30257211
+1763,Powai,3BHK,1,3,4th,West,Both,Yes,Independent House,1,0,0,0,14152465
+2381,Bandra,4BHK+,2,2,5th,West,Bike,No,Apartment,0,0,0,1,21984164
+2063,Andheri,1BHK,4,2,6th+,South,Car,Yes,Villa,0,1,1,0,14337205
+1929,Dadar,4BHK+,3,1,1st,North,Car,No,Independent House,1,1,0,1,17535486
+2438,Borivali,2BHK,3,2,5th,North,None,No,Villa,0,0,0,0,14371278
+3702,Goregaon,2BHK,2,1,2nd,South,None,Yes,Independent House,0,0,1,1,21522631
+2637,Andheri,1BHK,4,1,4th,North,Both,No,Independent House,1,1,0,1,16459698
+1706,Kurla,3BHK,3,3,5th,South,Car,Yes,Apartment,1,0,1,0,10415706
+4429,Borivali,1BHK,1,3,5th,North,Bike,Yes,Studio,0,1,1,1,22088276
+3075,Borivali,4BHK+,3,3,6th+,East,Bike,Yes,Studio,0,0,1,0,17675542
+1682,Bandra,3BHK,1,3,4th,East,Bike,No,Apartment,0,0,1,1,15107822
+1109,Powai,2BHK,2,2,1st,South,None,No,Villa,1,1,1,1,10459919
+4813,Kurla,3BHK,1,3,6th+,North,Bike,No,Studio,0,0,0,1,27266182
+4148,Dadar,2BHK,3,2,1st,West,None,Yes,Apartment,0,0,1,0,30356017
+1063,Bandra,3BHK,3,3,6th+,North,None,No,Apartment,1,0,0,1,10099623
+2398,Dadar,3BHK,3,2,4th,East,Both,Yes,Studio,1,1,1,0,18177584
+3845,Bandra,3BHK,2,1,Ground,East,Bike,No,Villa,0,0,1,1,34533812
+4143,Bandra,4BHK+,2,2,4th,North,Bike,Yes,Apartment,1,0,1,0,36150758
+1895,Bandra,4BHK+,4,2,4th,North,Car,Yes,Independent House,1,0,0,0,18632791
+3704,Powai,1BHK,3,3,1st,West,Both,Yes,Villa,0,0,1,0,27171279
+4163,Bandra,1BHK,1,2,1st,West,Car,No,Villa,1,0,1,1,35820620
+2253,Thane,2BHK,2,1,4th,North,Both,Yes,Studio,1,0,1,0,10491256
+1691,Goregaon,4BHK+,3,1,4th,North,Bike,Yes,Studio,0,1,1,1,11982318
+3981,Dadar,2BHK,3,3,4th,North,None,Yes,Independent House,1,1,0,0,30090121
+3857,Andheri,1BHK,2,1,1st,North,None,Yes,Apartment,0,0,1,0,22823665
+2036,Malad,2BHK,4,2,4th,South,None,Yes,Studio,0,1,0,0,10458171
+4096,Kurla,1BHK,2,1,4th,North,None,Yes,Studio,1,1,1,0,22073483
+3399,Kandivali,4BHK+,2,3,3rd,West,None,No,Villa,1,0,0,1,20005363
+3552,Powai,3BHK,1,2,Ground,East,Car,No,Studio,1,1,0,0,24817777
+1098,Andheri,4BHK+,1,3,2nd,South,Both,Yes,Studio,0,1,1,0,8669550
+2560,Borivali,2BHK,4,2,Ground,North,Bike,No,Studio,1,1,1,1,13407178
+4497,Thane,2BHK,3,1,3rd,East,Car,No,Studio,0,1,0,0,20703584
+1254,Kandivali,4BHK+,2,3,2nd,South,Both,Yes,Villa,1,1,1,0,10345274
+3874,Malad,4BHK+,4,3,6th+,East,None,Yes,Independent House,1,1,1,0,22556718
+2107,Andheri,1BHK,1,2,4th,North,Both,Yes,Independent House,1,1,1,0,13421703
+3177,Kandivali,2BHK,2,3,3rd,North,Both,No,Apartment,0,1,0,1,15112334
+2133,Andheri,2BHK,3,2,6th+,West,None,Yes,Studio,1,0,1,1,12993266
+3910,Thane,4BHK+,1,2,4th,North,None,No,Villa,1,0,1,0,22241293
+602,Malad,3BHK,1,2,1st,North,None,Yes,Apartment,0,1,1,1,4382909
+3655,Borivali,2BHK,1,2,5th,South,Bike,No,Apartment,0,1,0,1,19044298
+4618,Bandra,3BHK,4,1,3rd,West,None,Yes,Independent House,1,0,1,0,39466199
+4896,Dadar,4BHK+,3,2,1st,South,Bike,Yes,Villa,1,1,0,1,40096481
+1166,Borivali,4BHK+,2,3,3rd,East,None,No,Villa,1,1,1,0,10251215
+4789,Bandra,1BHK,4,1,3rd,North,Bike,No,Villa,0,0,0,1,40905929
+2727,Powai,2BHK,4,3,1st,East,Both,No,Independent House,0,0,1,1,20017765
+3331,Goregaon,3BHK,4,1,2nd,South,Car,No,Independent House,0,0,1,1,20275469
+597,Kurla,1BHK,1,2,Ground,North,Both,No,Independent House,0,1,0,0,4188115
+2330,Kurla,2BHK,3,1,4th,North,Both,No,Independent House,1,1,0,1,14096456
+3982,Dadar,1BHK,4,1,3rd,South,None,Yes,Independent House,0,0,0,0,29695103
+1008,Malad,4BHK+,2,3,4th,South,Bike,No,Studio,0,0,1,0,7416636
+3672,Thane,2BHK,3,3,5th,South,Car,Yes,Studio,0,1,1,1,17356553
+1547,Malad,1BHK,2,2,1st,South,None,Yes,Villa,1,0,1,0,9852859
+4682,Thane,1BHK,3,1,4th,South,None,No,Apartment,1,1,1,1,21411471
+3797,Malad,3BHK,2,1,1st,North,None,Yes,Villa,0,1,0,0,22277838
+2911,Goregaon,1BHK,1,1,4th,South,Both,No,Apartment,0,0,1,0,15888884
+2194,Powai,2BHK,4,2,Ground,North,Bike,No,Independent House,1,0,1,1,16243283
+1059,Powai,2BHK,2,2,Ground,North,Bike,Yes,Apartment,1,1,1,1,7882402
+3211,Bandra,3BHK,3,2,Ground,South,Car,Yes,Villa,1,0,1,1,29467841
+1769,Kandivali,2BHK,4,2,Ground,South,Bike,No,Villa,1,0,1,1,10929693
+2386,Powai,4BHK+,4,2,Ground,West,Bike,No,Apartment,1,0,1,0,18434592
+546,Powai,2BHK,3,3,Ground,North,None,Yes,Studio,1,0,1,0,4034225
+3619,Borivali,2BHK,2,1,1st,South,None,Yes,Independent House,1,1,0,0,19344686
+3311,Borivali,1BHK,1,1,3rd,South,Both,Yes,Independent House,1,1,1,1,17560991
+2134,Bandra,1BHK,1,1,4th,South,None,Yes,Villa,0,1,1,0,19439536
+2243,Kandivali,2BHK,2,1,Ground,West,None,No,Studio,0,1,1,1,10842127
+888,Dadar,3BHK,4,1,1st,West,None,No,Apartment,0,0,1,0,7777329
+3376,Borivali,1BHK,4,1,1st,East,None,No,Independent House,0,0,0,1,17933098
+2359,Dadar,3BHK,4,1,1st,North,Both,No,Studio,0,1,0,0,17945850
+2785,Andheri,2BHK,4,1,3rd,East,None,Yes,Independent House,0,1,0,0,17579842
+3319,Borivali,2BHK,2,3,4th,South,Car,Yes,Studio,1,0,0,1,17285737
+2202,Goregaon,4BHK+,4,1,3rd,West,Car,No,Studio,1,1,0,0,14033969
+4461,Kandivali,1BHK,3,3,2nd,West,Car,No,Villa,0,1,0,1,22229245
+3769,Bandra,2BHK,4,2,6th+,East,Car,No,Independent House,0,0,1,0,31739068
+662,Andheri,4BHK+,1,1,1st,West,None,No,Apartment,1,1,0,0,6286685
+1023,Kandivali,1BHK,4,2,2nd,South,Car,No,Villa,1,0,0,1,6971187
+1416,Goregaon,2BHK,2,2,5th,West,None,No,Villa,1,0,1,1,10433864
+4043,Kandivali,2BHK,1,2,Ground,East,Both,No,Apartment,0,1,0,0,18514567
+2449,Goregaon,1BHK,2,3,6th+,South,Car,No,Villa,1,0,1,0,15075633
+4123,Goregaon,1BHK,2,2,Ground,East,Bike,No,Studio,0,1,1,0,21909456
+4948,Dadar,1BHK,1,2,3rd,West,Car,Yes,Studio,0,0,0,0,35547305
+3508,Malad,2BHK,2,2,6th+,East,Car,No,Independent House,1,1,1,0,18704055
+4490,Andheri,2BHK,2,1,4th,East,None,Yes,Independent House,1,1,0,0,27666917
+2456,Kandivali,4BHK+,4,1,2nd,North,Car,Yes,Apartment,0,1,0,1,13838803
+3570,Thane,3BHK,3,3,4th,West,Bike,No,Independent House,1,0,1,1,18368814
+2082,Andheri,1BHK,2,3,3rd,West,None,No,Studio,1,0,1,1,12198543
+2655,Malad,2BHK,2,1,Ground,East,None,Yes,Apartment,0,1,0,0,13571242
+1554,Andheri,2BHK,2,3,6th+,North,Both,Yes,Apartment,1,0,1,0,9703503
+4899,Powai,1BHK,4,1,4th,West,Both,No,Independent House,0,1,1,0,33717053
+3591,Thane,3BHK,3,2,4th,South,Car,Yes,Studio,0,1,0,1,17731619
+2096,Malad,1BHK,1,2,Ground,East,Both,No,Apartment,1,0,0,1,10669749
+4391,Dadar,3BHK,4,3,6th+,West,Both,No,Studio,0,1,1,0,32559482
+2048,Kandivali,2BHK,4,1,2nd,South,Both,No,Studio,0,0,0,0,9342270
+1845,Kurla,3BHK,3,1,Ground,West,None,Yes,Studio,1,1,0,1,11561413
+4599,Malad,4BHK+,3,3,4th,South,None,Yes,Independent House,1,0,0,1,26509979
+4323,Bandra,2BHK,4,1,2nd,East,None,No,Villa,1,1,0,1,37623752
+653,Kandivali,4BHK+,1,2,2nd,West,Both,Yes,Villa,0,1,0,0,7642130
+3583,Malad,1BHK,4,3,Ground,West,None,Yes,Apartment,0,0,0,0,17650709
+2957,Powai,1BHK,3,3,4th,North,Both,Yes,Studio,1,1,0,0,19691833
+498,Kurla,1BHK,1,1,3rd,East,None,Yes,Independent House,0,1,1,1,4019052
+2600,Powai,3BHK,3,3,4th,South,None,Yes,Studio,1,0,0,1,18861462
+3361,Kurla,2BHK,1,1,1st,West,Bike,Yes,Studio,1,1,1,0,18497135
+4833,Bandra,1BHK,2,1,6th+,West,Car,Yes,Independent House,0,0,1,0,40202520
+4177,Kandivali,1BHK,3,1,5th,South,Both,No,Villa,1,1,1,1,21146237
+3269,Dadar,2BHK,3,1,3rd,East,Bike,Yes,Studio,0,0,0,0,24017997
+3634,Powai,1BHK,4,1,2nd,North,None,Yes,Studio,0,1,0,1,24671657
+4191,Powai,4BHK+,3,3,3rd,North,Both,Yes,Villa,1,1,1,1,33341139
+1356,Goregaon,2BHK,3,2,6th+,West,None,Yes,Independent House,0,1,0,0,8712567
+4467,Kurla,2BHK,2,2,2nd,South,Car,Yes,Apartment,1,0,1,1,24891317
+560,Borivali,2BHK,3,3,6th+,West,Bike,Yes,Villa,0,0,0,0,5324225
+4893,Kandivali,4BHK+,2,3,2nd,South,Car,Yes,Apartment,0,0,0,1,24854819
+1700,Kurla,2BHK,2,2,3rd,North,Bike,Yes,Apartment,0,0,1,1,10106453
+4387,Goregaon,4BHK+,2,2,2nd,East,None,No,Villa,1,1,1,0,28389151
+1927,Andheri,2BHK,2,2,2nd,South,Car,Yes,Studio,0,1,1,1,11909595
+1618,Kurla,3BHK,1,2,1st,North,Car,Yes,Apartment,1,0,0,0,9916467
+4896,Dadar,1BHK,4,2,4th,West,None,Yes,Apartment,0,0,1,0,35289461
+3504,Kandivali,3BHK,1,1,4th,South,Car,Yes,Independent House,0,0,0,1,18310221
+3135,Goregaon,1BHK,3,3,5th,East,Both,No,Studio,1,1,0,0,16867767
+4955,Andheri,4BHK+,1,1,5th,West,Bike,No,Apartment,1,0,0,0,31417754
+1354,Thane,3BHK,1,2,1st,West,Bike,No,Independent House,1,0,1,0,7946687
+4965,Goregaon,2BHK,3,2,5th,North,Bike,No,Studio,1,1,1,0,27241456
+3846,Thane,1BHK,3,2,6th+,South,Both,No,Villa,1,1,1,0,19214615
+1445,Kandivali,1BHK,3,1,3rd,West,Bike,No,Villa,0,0,0,0,8695620
+2093,Powai,3BHK,1,1,Ground,East,None,No,Independent House,0,1,0,1,16255314
+3836,Goregaon,4BHK+,1,2,6th+,South,Car,No,Villa,1,0,1,0,25305379
+962,Bandra,3BHK,3,1,Ground,East,Both,No,Apartment,0,1,0,1,9099897
+2885,Thane,4BHK+,4,1,Ground,West,Bike,No,Studio,0,0,0,1,15462665
+3754,Dadar,4BHK+,4,2,1st,East,None,No,Apartment,0,0,1,0,29533794
+625,Bandra,1BHK,2,1,6th+,North,Car,No,Apartment,1,0,1,1,5220323
+1359,Malad,3BHK,3,3,1st,East,Car,No,Villa,0,0,1,1,10036665
+4948,Malad,3BHK,2,3,2nd,South,Both,No,Apartment,0,1,0,0,25890876
+3467,Andheri,4BHK+,4,3,Ground,East,Both,No,Villa,0,1,0,0,24974593
+1215,Powai,3BHK,2,3,3rd,East,Both,No,Studio,1,1,0,0,9077686
+3520,Kandivali,2BHK,3,2,5th,North,None,Yes,Studio,0,1,0,1,16531591
+416,Goregaon,2BHK,3,2,3rd,East,None,No,Apartment,0,0,0,1,3229106
+1643,Borivali,3BHK,3,2,5th,East,Both,Yes,Independent House,1,0,1,0,10366111
+2605,Dadar,3BHK,1,3,Ground,West,Bike,No,Villa,1,1,0,0,21790782
+2924,Thane,4BHK+,2,3,Ground,West,Car,No,Villa,0,1,0,1,17836533
+1469,Kandivali,2BHK,4,1,Ground,South,Car,Yes,Apartment,0,1,0,1,7550511
+3844,Bandra,2BHK,4,1,1st,West,None,No,Villa,1,1,1,1,33925727
+2965,Malad,1BHK,4,3,6th+,West,Car,Yes,Villa,1,1,1,1,16949434
+1460,Dadar,4BHK+,1,3,5th,West,Bike,Yes,Independent House,1,0,1,0,13969165
+2727,Borivali,1BHK,1,3,6th+,West,Car,Yes,Independent House,1,0,0,1,14714006
+3820,Goregaon,2BHK,3,3,1st,North,None,No,Apartment,1,0,1,1,21569702
+701,Andheri,4BHK+,4,1,1st,West,None,No,Independent House,1,1,1,1,7717471
+4676,Borivali,3BHK,1,3,4th,North,Bike,No,Apartment,1,1,1,1,24681495
+1006,Dadar,4BHK+,3,1,3rd,North,Bike,Yes,Studio,0,1,0,0,9786766
+3570,Borivali,3BHK,4,3,3rd,West,Car,Yes,Apartment,1,1,1,0,19022935
+1099,Dadar,3BHK,2,3,2nd,East,Car,No,Studio,1,0,0,1,9270224
+1539,Dadar,4BHK+,3,3,1st,North,None,No,Apartment,0,0,0,1,13949582
+590,Kurla,3BHK,1,1,5th,East,Bike,No,Villa,1,1,1,0,6485563
+2700,Thane,1BHK,1,1,4th,East,Bike,No,Independent House,1,0,0,0,12783377
+1380,Malad,2BHK,3,2,4th,West,Bike,No,Studio,0,0,1,1,7337244
+3375,Kurla,3BHK,3,3,6th+,South,Car,Yes,Apartment,1,1,0,1,19799188
+1584,Goregaon,1BHK,1,2,3rd,West,Bike,Yes,Independent House,0,1,1,0,9466963
+3727,Kurla,3BHK,2,2,1st,South,None,Yes,Apartment,0,1,1,0,21249182
+3794,Powai,2BHK,4,1,2nd,South,None,No,Independent House,0,1,1,0,26955875
+527,Powai,1BHK,2,1,1st,West,Car,Yes,Independent House,0,1,0,0,4444385
+2465,Malad,2BHK,3,2,6th+,West,Both,Yes,Apartment,1,1,1,0,12755216
+2216,Borivali,2BHK,2,3,Ground,South,Car,Yes,Studio,0,0,0,0,11499133
+969,Thane,1BHK,1,1,1st,West,Both,Yes,Studio,0,0,1,1,4594818
+2295,Malad,1BHK,3,3,6th+,South,Bike,Yes,Villa,1,1,0,0,13633028
+3133,Dadar,1BHK,4,3,Ground,East,Car,No,Independent House,0,0,0,0,23289536
+4263,Bandra,4BHK+,1,2,Ground,West,None,Yes,Villa,0,1,1,0,39292016
+4414,Thane,1BHK,1,2,2nd,East,Bike,No,Villa,0,1,1,0,21786664
+3301,Thane,1BHK,4,2,5th,North,None,No,Apartment,0,1,1,1,15106527
+2086,Dadar,1BHK,4,2,3rd,East,Bike,No,Apartment,1,1,1,1,15492018
+3409,Dadar,1BHK,2,1,1st,East,Car,No,Apartment,0,0,1,0,24448333
+554,Andheri,3BHK,3,1,Ground,South,Both,No,Independent House,1,1,0,1,5684889
+2937,Malad,4BHK+,4,2,1st,East,Bike,Yes,Apartment,1,0,1,1,17486147
+1809,Dadar,2BHK,4,1,5th,West,Both,Yes,Apartment,0,1,1,1,13794390
+4457,Powai,1BHK,3,2,3rd,South,Bike,No,Independent House,0,1,0,1,31374669
+1184,Goregaon,3BHK,4,3,5th,North,None,No,Independent House,0,1,1,1,8822215
+3575,Bandra,3BHK,4,3,3rd,West,None,No,Studio,0,0,1,1,30362942
+4741,Malad,3BHK,2,3,4th,North,Bike,Yes,Apartment,1,1,0,0,24812886
+3206,Kandivali,2BHK,1,2,3rd,East,Both,No,Apartment,1,1,1,0,14775924
+937,Powai,1BHK,1,3,2nd,West,Car,Yes,Apartment,1,1,1,0,6234476
+2241,Borivali,4BHK+,1,1,5th,West,Car,No,Studio,0,0,1,0,13384846
+2855,Dadar,4BHK+,1,3,Ground,North,None,Yes,Apartment,1,0,0,0,22996542
+924,Kandivali,3BHK,4,3,4th,West,Car,No,Studio,0,0,1,1,5292753
+3350,Dadar,2BHK,3,3,2nd,West,None,Yes,Villa,0,1,0,0,26861932
+4531,Thane,2BHK,3,1,1st,West,Car,No,Studio,0,0,1,0,20772960
+4515,Powai,2BHK,2,2,5th,East,Bike,Yes,Villa,0,1,0,1,33410229
+2768,Thane,4BHK+,2,1,6th+,North,None,Yes,Apartment,0,0,1,1,15240698
+4247,Andheri,3BHK,4,2,6th+,West,None,Yes,Villa,1,0,0,0,28223054
+4895,Thane,1BHK,3,2,Ground,South,Bike,Yes,Studio,1,1,0,1,22058291
+3101,Andheri,4BHK+,3,3,3rd,South,None,Yes,Independent House,0,0,0,1,21928210
+1371,Andheri,3BHK,1,2,Ground,South,Car,Yes,Villa,1,1,0,1,11746921
+1566,Kandivali,3BHK,4,1,6th+,South,Car,Yes,Villa,0,1,0,1,10821614
+3174,Dadar,1BHK,4,1,1st,East,None,No,Apartment,0,0,0,0,22726090
+2382,Borivali,1BHK,1,2,4th,West,Car,No,Studio,0,1,1,1,11737914
+1253,Thane,1BHK,4,3,4th,North,Both,No,Villa,1,1,1,0,7573650
+4546,Powai,2BHK,4,3,5th,West,None,No,Villa,0,0,0,0,33036019
+4136,Andheri,1BHK,2,1,4th,East,Bike,No,Villa,0,0,0,1,26561786
+4169,Dadar,3BHK,3,3,5th,South,Both,Yes,Villa,1,1,0,1,33465852
+974,Bandra,1BHK,4,2,5th,East,None,Yes,Independent House,1,0,0,1,8903789
+3661,Malad,3BHK,2,2,5th,West,Bike,Yes,Studio,1,1,1,0,19380055
+1548,Kandivali,4BHK+,3,1,6th+,North,Car,Yes,Apartment,0,1,0,1,9734111
+2115,Borivali,2BHK,1,2,6th+,East,Bike,Yes,Apartment,0,0,1,1,11536452
+4254,Kurla,4BHK+,2,1,3rd,North,Both,No,Independent House,1,0,1,1,26727459
+2891,Kandivali,4BHK+,2,2,2nd,East,Car,No,Studio,0,0,0,1,15722377
+3060,Bandra,3BHK,3,1,5th,North,None,No,Villa,1,0,0,1,28382898
+3524,Malad,4BHK+,1,3,5th,North,Car,No,Independent House,1,1,1,0,20891830
+3451,Bandra,3BHK,2,2,2nd,South,None,Yes,Studio,0,1,1,1,29310853
+404,Thane,1BHK,4,2,Ground,North,None,Yes,Villa,0,0,0,1,4107524
+1276,Andheri,1BHK,4,1,5th,South,Bike,Yes,Independent House,1,0,0,1,8807750
+1391,Borivali,3BHK,4,1,3rd,West,Bike,No,Studio,1,1,0,0,7972298
+4542,Goregaon,1BHK,1,2,4th,West,Bike,Yes,Apartment,1,1,1,1,24821713
+4764,Andheri,2BHK,2,1,4th,South,Both,No,Apartment,1,1,1,0,28263508
+4865,Goregaon,4BHK+,4,2,1st,South,Both,Yes,Studio,0,1,0,0,28725803
+1035,Malad,2BHK,1,3,1st,East,Bike,Yes,Apartment,1,0,1,1,6092887
+2093,Dadar,4BHK+,4,1,4th,East,Both,No,Studio,1,1,1,1,17539239
+2082,Kurla,1BHK,3,2,4th,East,Car,Yes,Villa,1,1,0,1,13674252
+519,Powai,2BHK,2,3,6th+,West,Car,Yes,Studio,0,0,0,0,4019777
+1230,Andheri,1BHK,2,3,3rd,East,Both,No,Villa,0,1,1,0,9129566
+4075,Borivali,4BHK+,1,2,2nd,North,Both,Yes,Independent House,1,1,1,0,23571602
+1769,Bandra,3BHK,1,1,1st,North,Car,No,Studio,0,0,0,0,15438278
+1140,Borivali,3BHK,2,2,6th+,East,None,Yes,Independent House,0,0,0,0,7671674
+516,Malad,2BHK,4,3,6th+,North,Car,Yes,Apartment,0,0,0,0,2959794
+3238,Goregaon,1BHK,4,2,2nd,West,Car,Yes,Villa,1,1,0,1,19922107
+1550,Bandra,1BHK,3,1,6th+,North,Both,Yes,Studio,1,1,0,1,12824515
+2331,Powai,2BHK,4,3,3rd,West,Car,Yes,Independent House,0,0,1,0,16981565
+1412,Powai,3BHK,1,2,4th,South,Both,Yes,Villa,1,0,1,1,13145636
+2064,Andheri,4BHK+,1,1,5th,South,Both,Yes,Villa,1,1,1,1,16901651
+1481,Malad,2BHK,4,3,2nd,South,Bike,Yes,Apartment,0,0,1,0,7963470
+912,Dadar,4BHK+,1,1,4th,South,Car,No,Apartment,0,0,0,0,8945926
+3249,Malad,3BHK,2,3,4th,North,None,No,Villa,1,0,0,1,19626009
+959,Goregaon,1BHK,2,2,Ground,East,Bike,Yes,Villa,0,1,0,0,7226298
+4072,Borivali,3BHK,4,1,2nd,North,Both,Yes,Studio,1,1,1,0,21404549
+4983,Powai,2BHK,2,3,6th+,West,Both,No,Villa,1,1,1,1,36472580
+3743,Borivali,1BHK,2,1,5th,North,None,Yes,Studio,0,1,1,0,18333423
+4470,Borivali,2BHK,3,1,2nd,North,Both,Yes,Villa,1,1,0,1,24964400
+1870,Borivali,2BHK,3,2,6th+,West,Car,No,Apartment,1,1,1,1,10176158
+980,Powai,3BHK,2,1,4th,South,Bike,Yes,Studio,0,0,0,1,8050707
+2694,Kandivali,2BHK,4,3,5th,South,Both,Yes,Independent House,0,1,0,1,13806736
+3547,Thane,3BHK,3,3,6th+,South,Both,No,Apartment,0,1,0,1,17410455
+4649,Goregaon,1BHK,1,3,3rd,East,None,Yes,Studio,1,0,0,0,24978731
+2079,Kandivali,3BHK,1,3,6th+,West,Car,Yes,Studio,0,1,0,0,10429504
+3906,Goregaon,1BHK,1,2,Ground,West,Both,No,Independent House,0,1,0,0,22030530
+3144,Bandra,3BHK,4,1,4th,North,None,Yes,Studio,0,0,1,0,26714503
+3756,Malad,4BHK+,2,2,6th+,East,Both,No,Villa,0,0,0,1,23456379
+4445,Malad,4BHK+,1,1,1st,South,None,Yes,Independent House,1,0,0,1,25612517
+1643,Kurla,2BHK,4,1,1st,East,None,Yes,Apartment,1,1,1,0,9289441
+3518,Malad,3BHK,3,1,Ground,West,Car,No,Apartment,0,0,0,1,18767075
+2541,Powai,3BHK,2,2,3rd,West,Both,No,Villa,1,1,1,0,20305976
+3459,Dadar,1BHK,3,1,4th,North,Car,Yes,Apartment,0,1,1,0,24861196
+4948,Andheri,2BHK,4,2,2nd,North,None,No,Studio,0,1,1,0,29164720
+3359,Kurla,3BHK,1,3,Ground,West,Bike,No,Studio,1,1,0,1,19433599
+2665,Andheri,2BHK,1,3,3rd,South,Both,Yes,Villa,1,0,0,1,18376476
+2879,Goregaon,4BHK+,4,1,2nd,South,Bike,Yes,Apartment,0,0,1,1,18331319
+2035,Andheri,3BHK,1,2,1st,East,Both,Yes,Apartment,0,1,0,1,13367764
+2157,Andheri,3BHK,2,3,1st,West,Car,No,Villa,1,0,0,0,15657796
+4852,Kurla,2BHK,4,2,2nd,West,Car,No,Independent House,0,1,1,1,27671211
+2470,Bandra,3BHK,3,2,Ground,South,Car,No,Apartment,1,1,1,1,21492550
+3249,Borivali,2BHK,4,1,1st,South,Car,No,Independent House,0,1,0,1,17625876
+3651,Malad,3BHK,2,3,4th,West,Car,Yes,Apartment,0,0,1,0,19359256
+4130,Malad,1BHK,2,1,5th,North,Bike,No,Apartment,1,1,1,0,20582085
+2889,Powai,2BHK,4,1,6th+,West,Car,Yes,Apartment,1,1,1,1,20246871
+2031,Kurla,3BHK,4,3,2nd,West,None,No,Apartment,1,0,0,1,12479890
+3216,Powai,4BHK+,1,3,2nd,South,None,Yes,Studio,1,0,0,1,24530341
+1415,Dadar,3BHK,2,2,1st,South,Bike,Yes,Independent House,1,0,0,1,12472577
+1748,Dadar,4BHK+,4,3,Ground,North,Both,Yes,Independent House,1,0,1,0,16142378
+3487,Powai,4BHK+,4,2,4th,North,None,No,Apartment,1,1,0,1,26386356
+3239,Kurla,1BHK,2,2,Ground,East,Both,Yes,Apartment,0,0,1,1,18052955
+735,Powai,2BHK,4,2,3rd,West,Bike,Yes,Independent House,0,1,0,1,6597159
+4992,Malad,3BHK,1,3,3rd,South,Both,No,Studio,0,0,0,0,25511866
+1295,Kandivali,1BHK,2,1,5th,North,Both,Yes,Villa,1,0,1,0,8020415
+3946,Thane,3BHK,1,2,1st,East,Both,No,Villa,1,0,0,1,21403030
+1251,Andheri,4BHK+,1,1,1st,East,Both,No,Independent House,1,0,1,1,11046405
+2087,Thane,2BHK,1,1,1st,South,Bike,Yes,Apartment,0,0,0,1,10321138
+2331,Kurla,3BHK,1,3,5th,South,None,Yes,Apartment,1,0,0,1,14075822
+4146,Thane,3BHK,2,1,3rd,East,Car,No,Studio,1,1,1,1,20092513
+2827,Dadar,4BHK+,1,1,Ground,North,Both,Yes,Villa,0,0,1,0,25018437
+1968,Goregaon,3BHK,1,3,5th,East,None,No,Studio,1,0,1,0,11719917
+4400,Andheri,3BHK,4,2,5th,West,None,No,Villa,0,0,0,0,28836907
+3138,Borivali,4BHK+,2,1,Ground,West,Bike,No,Independent House,0,0,0,1,19141534
+3898,Kurla,1BHK,2,3,1st,South,None,Yes,Villa,1,1,0,0,23311300
+4313,Andheri,4BHK+,3,1,4th,North,Bike,No,Studio,1,0,1,0,27549582
+1466,Thane,1BHK,2,1,Ground,North,Both,Yes,Studio,1,0,1,0,6555093
+4780,Dadar,2BHK,2,2,3rd,West,Both,Yes,Studio,0,0,1,1,35296724
+2844,Bandra,1BHK,3,1,2nd,East,Car,Yes,Independent House,0,0,0,1,24188671
+4507,Kandivali,1BHK,2,3,2nd,South,Car,Yes,Villa,0,1,0,0,22535048
+3773,Borivali,2BHK,2,1,6th+,East,Car,No,Villa,1,0,1,1,21481750
+4369,Kandivali,1BHK,2,2,6th+,East,None,Yes,Studio,1,1,0,0,19680368
+2946,Andheri,4BHK+,2,2,5th,East,Both,No,Villa,1,0,1,0,21882377
+1153,Dadar,1BHK,3,3,2nd,North,Bike,No,Apartment,1,1,0,0,8269077
+2482,Dadar,2BHK,2,2,4th,West,Car,Yes,Apartment,0,1,0,0,18499704
+3174,Thane,4BHK+,2,1,1st,North,Bike,No,Apartment,0,0,1,1,16898989
+3296,Malad,2BHK,3,2,3rd,West,Bike,No,Villa,0,0,0,1,19206275
+4585,Thane,2BHK,4,3,6th+,South,Car,Yes,Independent House,0,1,0,1,22403934
+1175,Malad,3BHK,1,2,4th,South,Both,No,Independent House,1,1,1,1,8037386
+2025,Malad,3BHK,4,2,3rd,East,Car,No,Independent House,1,0,1,0,12165772
+3469,Borivali,2BHK,3,2,3rd,West,Bike,No,Independent House,1,1,0,1,18924171
+817,Thane,2BHK,1,3,1st,West,Car,No,Apartment,0,1,1,0,4183870
+514,Bandra,2BHK,3,2,5th,West,Bike,Yes,Apartment,0,1,0,1,4989699
+1016,Powai,3BHK,3,2,2nd,East,Bike,No,Studio,1,0,1,1,8119205
+4374,Powai,3BHK,2,1,1st,East,Car,No,Villa,1,1,0,1,33068188
+3667,Thane,1BHK,1,3,4th,South,None,No,Villa,0,1,0,0,18407186
+1225,Thane,1BHK,2,2,5th,North,Car,No,Independent House,1,1,1,0,6481930
+1916,Kandivali,2BHK,1,3,4th,West,None,Yes,Apartment,0,0,0,0,9324619
+3546,Borivali,4BHK+,3,2,5th,West,Bike,No,Independent House,0,0,0,0,20735366
+812,Thane,4BHK+,3,2,6th+,North,Bike,Yes,Studio,0,1,1,1,6512766
+1128,Kandivali,3BHK,4,2,4th,West,None,No,Villa,1,0,1,0,8264728
+3748,Malad,3BHK,1,1,1st,East,Bike,Yes,Villa,1,1,0,0,21788305
+3208,Dadar,3BHK,2,1,5th,East,None,Yes,Independent House,0,0,1,1,25405173
+1075,Dadar,2BHK,4,1,5th,West,None,Yes,Studio,1,0,1,1,8468892
+3865,Malad,4BHK+,4,3,3rd,East,Bike,Yes,Villa,0,1,0,0,23840440
+2904,Kurla,1BHK,4,3,3rd,East,Both,Yes,Studio,0,0,0,1,15950752
+3367,Kandivali,2BHK,2,1,Ground,West,None,No,Studio,0,0,1,0,15561935
+3186,Kandivali,1BHK,4,3,4th,South,Car,No,Independent House,0,0,1,1,15395477
+1522,Malad,1BHK,2,2,3rd,North,Car,No,Apartment,1,1,1,0,7582041
+4479,Bandra,2BHK,4,2,Ground,East,Bike,Yes,Independent House,0,0,0,0,37778430
+1971,Goregaon,1BHK,2,2,6th+,South,Both,No,Apartment,0,0,0,0,10534309
+2543,Andheri,4BHK+,3,1,6th+,East,Bike,Yes,Studio,1,1,0,0,17228449
+2087,Malad,1BHK,3,3,3rd,East,Both,Yes,Apartment,0,0,0,0,10525834
+4532,Thane,4BHK+,3,1,4th,North,None,No,Studio,0,0,0,1,22854354
+4251,Thane,4BHK+,3,3,5th,East,None,No,Villa,1,0,0,0,23770187
+3840,Borivali,4BHK+,3,2,2nd,North,None,Yes,Villa,1,0,0,0,23426157
+4166,Malad,3BHK,4,1,4th,North,None,Yes,Villa,1,0,1,0,23757015
+2726,Borivali,1BHK,4,3,1st,North,Car,No,Independent House,0,1,1,0,14391776
+3314,Malad,2BHK,4,3,6th+,South,Car,No,Independent House,1,1,0,0,17649786
+4352,Kandivali,2BHK,2,2,3rd,West,Bike,No,Studio,1,0,0,1,20242669
+995,Andheri,1BHK,2,1,3rd,South,Both,No,Villa,0,0,0,1,8296774
+1128,Kandivali,3BHK,2,1,5th,West,None,Yes,Independent House,0,0,1,0,7108018
+1765,Goregaon,3BHK,2,1,1st,West,None,No,Villa,0,1,0,1,13107837
+4892,Dadar,4BHK+,3,2,5th,North,Both,No,Independent House,0,1,1,0,38611785
+1098,Powai,1BHK,3,1,1st,East,Both,No,Apartment,0,0,1,1,7888838
+795,Malad,1BHK,3,2,2nd,North,Bike,Yes,Apartment,1,0,1,1,4231040
+4571,Goregaon,2BHK,1,2,6th+,East,Both,Yes,Villa,1,1,1,0,27155655
+4760,Dadar,1BHK,4,2,3rd,West,None,Yes,Studio,1,0,1,1,34467829
+2902,Kurla,3BHK,2,3,3rd,North,None,Yes,Independent House,0,1,0,1,18043075
+2219,Andheri,1BHK,2,1,2nd,East,None,No,Independent House,0,1,0,0,13774083
+1117,Borivali,2BHK,3,1,Ground,South,None,Yes,Apartment,0,0,1,0,6190589
+3182,Borivali,4BHK+,2,2,6th+,East,None,No,Apartment,1,1,0,1,18362250
+3977,Kandivali,2BHK,2,2,5th,North,Bike,No,Studio,1,0,1,1,18483084
+543,Thane,2BHK,4,1,2nd,South,None,No,Studio,0,0,1,1,3162453
+3540,Dadar,4BHK+,3,2,5th,East,Bike,No,Studio,1,0,0,0,27689894
+4891,Kurla,2BHK,4,1,4th,East,None,Yes,Villa,0,0,0,1,29471101
+3338,Goregaon,2BHK,1,3,3rd,East,Car,Yes,Apartment,1,0,0,1,18756928
+4036,Andheri,1BHK,1,2,5th,East,Car,Yes,Villa,1,0,0,1,26090320
+3622,Dadar,1BHK,1,1,1st,East,Car,No,Apartment,1,1,0,0,25961784
+1567,Kurla,4BHK+,3,2,5th,South,Car,No,Apartment,0,1,1,0,10762190
+3016,Powai,1BHK,2,1,4th,West,Bike,No,Independent House,1,1,0,0,21265580
+1462,Malad,1BHK,3,1,6th+,South,Bike,No,Apartment,1,1,0,0,7048469
+2556,Borivali,2BHK,3,2,3rd,South,Both,No,Apartment,0,0,0,1,13274690
+3382,Goregaon,3BHK,2,3,2nd,South,None,Yes,Villa,1,1,1,0,21670819
+3694,Borivali,1BHK,4,1,4th,West,Car,No,Apartment,0,1,0,1,18653311
+1556,Goregaon,3BHK,1,1,3rd,North,Bike,Yes,Villa,0,1,1,1,11883220
+1132,Kandivali,1BHK,4,1,5th,West,None,No,Studio,0,0,0,1,5355659
+4730,Thane,1BHK,1,3,6th+,South,None,No,Apartment,0,1,0,1,21656265
+1353,Goregaon,4BHK+,3,3,Ground,East,Bike,Yes,Apartment,0,0,1,0,9707739
+2939,Borivali,4BHK+,1,2,6th+,East,Car,Yes,Villa,1,1,0,0,19337596
+3724,Kandivali,4BHK+,3,3,Ground,South,Both,No,Studio,0,0,0,0,19194373
+3701,Goregaon,3BHK,4,2,1st,East,None,No,Independent House,0,0,1,0,22097979
+1942,Powai,2BHK,3,2,6th+,South,Both,No,Studio,0,1,0,0,13272465
+1591,Thane,1BHK,4,3,3rd,East,Car,No,Villa,0,0,1,1,9632692
+3393,Goregaon,1BHK,2,2,Ground,West,Car,Yes,Studio,1,0,1,0,18380788
+3081,Kandivali,1BHK,2,3,2nd,North,Both,No,Villa,0,1,1,0,15996566
+1617,Dadar,3BHK,2,2,3rd,North,Car,Yes,Villa,1,1,1,0,14840199
+1940,Bandra,4BHK+,3,3,2nd,West,None,No,Independent House,0,1,1,0,18907948
+3636,Kurla,2BHK,2,3,6th+,West,Both,Yes,Apartment,1,0,0,1,20477714
+2786,Bandra,3BHK,1,2,2nd,South,Car,Yes,Villa,0,0,0,1,26214699
+4119,Bandra,4BHK+,4,1,Ground,South,Both,No,Villa,0,0,0,1,38234991
+1788,Andheri,3BHK,4,2,3rd,South,None,Yes,Independent House,1,1,1,1,12903122
+2256,Powai,2BHK,1,3,5th,East,Car,No,Villa,0,0,1,1,18030538
+1765,Dadar,4BHK+,3,1,4th,South,None,Yes,Apartment,1,0,1,0,15342778
+899,Malad,3BHK,3,2,Ground,West,Car,No,Independent House,0,0,1,1,6805871
+2080,Goregaon,2BHK,4,2,Ground,North,Bike,Yes,Apartment,1,0,0,1,12124888
+910,Kurla,1BHK,2,2,5th,East,Car,No,Apartment,0,0,0,1,5324929
+4712,Thane,2BHK,3,1,3rd,South,Both,No,Independent House,0,0,1,0,22686107
+1724,Dadar,1BHK,3,3,3rd,East,Car,Yes,Villa,1,0,1,0,14575451
+1555,Borivali,3BHK,1,2,6th+,East,None,Yes,Apartment,0,1,0,1,9255473
+2227,Malad,4BHK+,1,2,2nd,South,None,Yes,Apartment,0,1,1,0,13435268
+3541,Andheri,4BHK+,2,2,6th+,East,Car,Yes,Apartment,0,1,1,0,23451280
+3886,Andheri,3BHK,3,2,5th,North,Both,No,Apartment,0,0,1,1,24311366
+2210,Dadar,4BHK+,3,2,6th+,West,Bike,Yes,Independent House,0,0,0,0,19250426
+3323,Kandivali,4BHK+,1,3,5th,West,Both,No,Independent House,0,1,0,0,18425242
+2614,Bandra,1BHK,3,3,3rd,North,Bike,Yes,Studio,1,0,1,0,20959836
